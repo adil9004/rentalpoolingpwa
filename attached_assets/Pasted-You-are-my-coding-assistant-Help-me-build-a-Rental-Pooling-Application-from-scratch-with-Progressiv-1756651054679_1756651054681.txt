@@ -1,0 +1,122 @@
+You are my coding assistant. Help me build a Rental Pooling Application from scratch with Progressive Web App (PWA) features, using MERN stack (MongoDB, Express.js, React.js, Node.js). Follow these requirements:
+
+🔹 Project Overview
+
+A carpool/rental pooling platform where drivers can post rides and passengers can search and book rides.
+
+Should work as a Progressive Web App (PWA): offline support, push notifications, add-to-home-screen.
+
+Must be scalable, responsive, and secure.
+
+🔹 Tech Stack
+
+Frontend: React.js + Tailwind CSS
+
+Backend: Node.js + Express.js
+
+Database: MongoDB (Mongoose ODM)
+
+Authentication: JWT (JSON Web Tokens)
+
+Maps Integration: Google Maps API (for routes, location search)
+
+Hosting/Deployment: Start with Replit deployment; later support Vercel/Render/Heroku
+
+PWA Features: Service workers, web app manifest, caching strategy
+
+🔹 Core Modules to Implement
+1. User Management
+
+User Registration/Login with JWT
+
+Role-based access: driver, passenger, admin
+
+User profile with contact info and preferences
+
+2. Ride Management
+
+Driver can create a ride (source, destination, date/time, seats, stops).
+
+Passenger can search rides by origin, destination, date/time.
+
+Booking system (seat reservation, driver confirmation).
+
+Ride status: upcoming, ongoing, completed.
+
+3. Scheduling & Routes
+
+Support one-time or recurring rides.
+
+Dynamic routing (adjust pickups/drop-offs).
+
+Integrate Google Maps for route display.
+
+4. Payment & Cost Sharing
+
+Simple fare calculation (per km or fixed split).
+
+Payment gateway integration (Stripe/PayPal) – optional.
+
+Cost splitting among passengers.
+
+5. Notifications & Communication
+
+Push notifications (ride confirmation, reminders).
+
+In-app chat or messaging (Socket.IO).
+
+6. Reviews & Ratings
+
+Passengers can rate drivers and leave feedback.
+
+Build trust system with average ratings.
+
+7. Admin Dashboard
+
+Admin can manage users, rides, and disputes.
+
+Generate analytics (popular routes, ride statistics).
+
+🔹 AI Features (optional, later stage)
+
+Ride Matching: Use scikit-learn or TensorFlow.js to suggest best ride matches.
+
+Route Optimization: Use Google OR-Tools or Maps API heuristics.
+
+Demand Prediction: Basic ML model to predict ride demand hotspots.
+
+🔹 Deliverables
+
+Full MERN app running on Replit.
+
+PWA functionality tested (offline mode, add-to-home-screen).
+
+REST APIs for user, ride, booking, payments, reviews.
+
+Proper file structure (/frontend, /backend).
+
+Deployment instructions.
+
+🔹 Instructions for You (Replit AI)
+
+Scaffold the MERN project with proper folder structure.
+
+Create all necessary models, routes, and controllers.
+
+Build React frontend with Tailwind UI.
+
+Integrate Google Maps API for ride creation and search.
+
+Add PWA features (service worker, manifest).
+
+Implement JWT authentication (login/logout/roles).
+
+Implement booking logic and seat management.
+
+Add review/rating system.
+
+Add notifications (Firebase or Web Push).
+
+Provide deployment steps on Replit.
+
+👉 Start by scaffolding the MERN project with folder structure (frontend + backend) and explain each step before writing code. Then continue module by module.
